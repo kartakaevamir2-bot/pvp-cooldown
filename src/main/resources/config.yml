@@ -1,0 +1,6 @@
+# Время действия режима PvP (в секундах после последнего удара)
+pvp-duration-seconds: 15
+
+# Кулдауны в PvP (в секундах)
+ender-pearl-cooldown-seconds: 15
+golden-apple-cooldown-seconds: 10

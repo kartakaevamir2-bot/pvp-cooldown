@@ -1,0 +1,5 @@
+name: PvPCooldown
+version: 1.0.0
+main: com.example.pvpcooldown.PvPCooldownPlugin
+api-version: '26.3'
+description: Кулдаун на жемчуг Энда (15 сек) и золотое яблоко (10 сек) в PvP для Paper 26.3.
